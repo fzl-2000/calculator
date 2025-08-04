@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:wght@386&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --bodylight--background:#F0DAFF;
+    --bodyinner--background:#E2B2FF;
+    --body--circle--background:rgb(164, 17, 255);
+    --calulator--light--background:rgb(249, 239, 255,.9);
+    --calculator--light--button--op:#e9c5ff;
+    --calculator--light--buuton:#FFFFFF;
+    --calculator--dark--button:#090809;
+    --calculator--dark--button--op:#46384E;
+    --calculator--dark--buuton:#211B24;
+    
+}
+body {
+    overflow-x: hidden;
+    width: 100%;
+   font-family: "Roboto", sans-serif;
+   background-color: var( --bodylight--background);
+}
