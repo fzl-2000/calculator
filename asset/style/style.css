@@ -16,20 +16,29 @@
     box-shadow: 0 0 20px rgba(0, 0, 0, .7);
 }
 /***************claculator -style*********************/
-.light-calulator{
-    width: 250px;
+.light-calculator {
+    width: 300px;
     height: 500px;
     background-color: var( --calulator--light--background);
     border-radius: 25px;
-    overflow: hidden;
     padding: 1rem;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
     position: absolute;
-   top: -1rem;
-   left: -7rem;
+    top: -1rem;
+    left: -7rem;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
 }
-.res{
+.result{
     height: 25%;
+    width: 100%;
+    min-width: 300px;
+
+}
+#current-input{
+    background: #dbdbdb;
 }
 .erase{
     border-bottom:1px solid rgb(202, 202, 202);
@@ -44,7 +53,7 @@
     grid-template-rows: repeat(6,1fr);
     grid-gap: 1rem;
 }
-.grid-item{
+.numbers-op button{
     width: 40px;
     height: 40px;
     border-radius: 50%;
@@ -58,7 +67,7 @@
     border: none;
 
 }
-.grid-item.op{
+.numbers-op .op{
     background-color: var(--calculator--light--button--op);
 }
 .grid-item:nth-child(1){
