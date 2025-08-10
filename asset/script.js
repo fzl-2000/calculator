@@ -23,3 +23,29 @@ function inputnums(e) {
         handleNumber(target.dataset.input);
     }
 }
+
+function handleNumber(data) {
+    if (lastOperator === "=") {
+        currentInput = "0";
+        fullExpression = "";
+        lastOperator = null;
+    }
+
+    if (currentInput === "0" && data !== '.') {
+        currentInput = "";
+    }
+
+    if (currentInput.length >= 15)
+         return;
+
+    if (data === '.') {
+        if (!currentInput.includes('.')) {
+            currentInput += data;
+        }
+    } else {
+        currentInput += data;
+    }
+
+    lastOperator = null;
+}
+
