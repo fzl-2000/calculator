@@ -11,9 +11,9 @@
     --calulator--light--background:rgb(249, 239, 255,.9);
     --calculator--light--button--op:#e9c5ff;
     --calculator--light--buuton:#FFFFFF;
-    --calculator--dark--button:#090809;
+    --calculator--dark--button:#211B24;
     --calculator--dark--button--op:#46384E;
-    --calculator--dark--buuton:#211B24;
+    --calculator--dark--background:rgb(4, 4, 5,.8);
     
 }
 body {
@@ -21,4 +21,10 @@ body {
     width: 100%;
    font-family: "Roboto", sans-serif;
    background-color: var( --bodylight--background);
+}
+button{
+    font-size: 1.3rem;
+    cursor: pointer;
+    border: none;
+ 
 }
