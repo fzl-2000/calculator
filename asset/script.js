@@ -59,6 +59,9 @@ class calculator{
         }
       } catch {
         this.finalResult = "خطا در محاسبه";
+        setTimeout(() => {
+            this.reset()
+        }, 2000);
       }
     } else if (operator === "+/-") {
       if (this.currentInput) {

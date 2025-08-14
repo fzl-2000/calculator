@@ -1,0 +1,32 @@
+@media (max-width: 768px) {
+    .container{
+        align-items: flex-start;
+    }
+    .inner-container{
+         background: none;
+        box-shadow: none;
+    }
+    .dark-calculator {
+        position: static;
+        margin:.5rem auto;
+        width: 90%;
+        max-width: 300px;
+    }
+    .light-calculator{
+        position: static;
+        margin:.5rem auto;
+        width: 90%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        font-size: 1.5rem;
+    }
+    
+    .light-calculator,
+    .dark-calculator {
+        height: 450px;
+    }
+}
